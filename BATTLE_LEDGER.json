@@ -1,0 +1,186 @@
+{
+  "events": [
+    {
+      "seq": 0,
+      "ts": 1798266523.5846267,
+      "kind": "battle_open",
+      "correlation_id": "sf-smartfallback",
+      "policy_hash": "",
+      "region": "",
+      "data": {
+        "composer": "the composer (sandbox)",
+        "mode": "deterministic/not-private-stack",
+        "gate": "real pytest harness + real iaiso-governor"
+      },
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "sig": "52aa79dd03b64678bbf6974eed01278bfdfe8d1252731b0caea17ba09c5f90ef",
+      "hash": "7363b3b3d9805d85834a2eb4839d6be490be6bcd44c4e04c08013077120ee962"
+    },
+    {
+      "seq": 1,
+      "ts": 1798266523.585862,
+      "kind": "finding_fixed",
+      "correlation_id": "round1",
+      "policy_hash": "",
+      "region": "",
+      "data": {
+        "code": "SF-SEC-01",
+        "title": "corroboration spoofable via source names",
+        "fail_before": "1 attacker w/ 2 fake sources forced failover",
+        "fix": "trusted-source allowlist"
+      },
+      "prev_hash": "7363b3b3d9805d85834a2eb4839d6be490be6bcd44c4e04c08013077120ee962",
+      "sig": "9b416a2c4e5516a2562fbad2f0ce7d81924697385beac0b0f30b617a53599619",
+      "hash": "ff1499d55ad5001bffc03803b4813603ec965d6678af7c83e5c6bfd6983d656c"
+    },
+    {
+      "seq": 2,
+      "ts": 1798266523.5859206,
+      "kind": "finding_fixed",
+      "correlation_id": "round1",
+      "policy_hash": "",
+      "region": "",
+      "data": {
+        "code": "SF-COR-02",
+        "title": "failback measured active route, not primary",
+        "fail_before": "failback could fire on fallback health",
+        "fix": "per-target health tracking"
+      },
+      "prev_hash": "ff1499d55ad5001bffc03803b4813603ec965d6678af7c83e5c6bfd6983d656c",
+      "sig": "d3b4d294279d88d4465bec037d91671cbbfaecde2f5498ab1e0a7e9c5d0414b3",
+      "hash": "014038f1d655f5466cd2c5e3e22c0dfffafdcef4f6cc874e3cc16843adf13e2e"
+    },
+    {
+      "seq": 3,
+      "ts": 1798266523.5859716,
+      "kind": "finding_fixed",
+      "correlation_id": "round1",
+      "policy_hash": "",
+      "region": "",
+      "data": {
+        "code": "SF-SEC-03",
+        "title": "no signal freshness",
+        "fail_before": "stale reading could trigger failover",
+        "fix": "policy.signal_max_age_s drop"
+      },
+      "prev_hash": "014038f1d655f5466cd2c5e3e22c0dfffafdcef4f6cc874e3cc16843adf13e2e",
+      "sig": "a7a2ef1a0c4c7506da73c9adaea14e11bf4af8be60c2ccc9170b1e5ed6ebcf8d",
+      "hash": "18d48ec5f0f435c87732289000e99a7c902806345523e35f79e4dc7798aab980"
+    },
+    {
+      "seq": 4,
+      "ts": 1798266523.5859935,
+      "kind": "finding_fixed",
+      "correlation_id": "round1",
+      "policy_hash": "",
+      "region": "",
+      "data": {
+        "code": "SF-FUN-04",
+        "title": "no cascading failover",
+        "fail_before": "degraded fallback had no next hop",
+        "fix": "cascade to next eligible target"
+      },
+      "prev_hash": "18d48ec5f0f435c87732289000e99a7c902806345523e35f79e4dc7798aab980",
+      "sig": "5a4a841e5d8391db697940b01cf5f5a34258255b0063f4675e573e93a388ecc9",
+      "hash": "b6ee445fc808abf130163903a0be77100f2991184d60cc7013c4da2af935dd32"
+    },
+    {
+      "seq": 5,
+      "ts": 1798266523.5860145,
+      "kind": "round_result",
+      "correlation_id": "round1",
+      "policy_hash": "",
+      "region": "",
+      "data": {
+        "tests_before": 13,
+        "tests_after": 17,
+        "all_pass": true
+      },
+      "prev_hash": "b6ee445fc808abf130163903a0be77100f2991184d60cc7013c4da2af935dd32",
+      "sig": "a9f7f029efdcc5d10713625953d9e7e136ce3289bc99dfaca1700904ed60a946",
+      "hash": "f8b096395d4cedd3ab36ffe994588b59f2f19031f6efa8bd4320481e9dca378e"
+    },
+    {
+      "seq": 6,
+      "ts": 1798266523.5862932,
+      "kind": "round_result",
+      "correlation_id": "round2-validate",
+      "policy_hash": "",
+      "region": "",
+      "data": {
+        "cli_selftest": "ALL ENFORCED",
+        "governor_integration": "PASS",
+        "regressions": 0
+      },
+      "prev_hash": "f8b096395d4cedd3ab36ffe994588b59f2f19031f6efa8bd4320481e9dca378e",
+      "sig": "34fca85c2a1d1cce841834d9b3b6f070a89fa32a4e0e60a97491f1d82a9ce916",
+      "hash": "2c424167598d0bf744ba9c861275c1aa5fa481cd1c301fa82c605a90f90700be"
+    },
+    {
+      "seq": 7,
+      "ts": 1798266523.586316,
+      "kind": "gate",
+      "correlation_id": "performance",
+      "policy_hash": "",
+      "region": "",
+      "data": {
+        "policy_evals_per_s_2vcpu": "52k-67k",
+        "note": "deterministic core"
+      },
+      "prev_hash": "2c424167598d0bf744ba9c861275c1aa5fa481cd1c301fa82c605a90f90700be",
+      "sig": "98ef56243fd4514b7e56495441fcbe7f2b1e82afda2ef4e7ab96134891defe56",
+      "hash": "85cba72bbedbbe3d3932222e6096f79c9c3c9c991d18b2cf5029d5848a0579b8"
+    },
+    {
+      "seq": 8,
+      "ts": 1798266523.5863276,
+      "kind": "gate",
+      "correlation_id": "governor_live",
+      "policy_hash": "",
+      "region": "",
+      "data": {
+        "authorized_when_healthy": "layer0.grant",
+        "refused_under_pressure": "layer0.deny pressure:cpu",
+        "fail_closed": true
+      },
+      "prev_hash": "85cba72bbedbbe3d3932222e6096f79c9c3c9c991d18b2cf5029d5848a0579b8",
+      "sig": "5967da9158ec013369237344944ee97c5db7bdb8dbbccb606419156b9009054b",
+      "hash": "b1ce85d296d26b2daa2f72a82c86fc1ba9e008844acfc29a4e1e62efb41ff51d"
+    },
+    {
+      "seq": 9,
+      "ts": 1798266523.5863366,
+      "kind": "gate",
+      "correlation_id": "calibration",
+      "policy_hash": "",
+      "region": "",
+      "data": {
+        "module": "calibrate.py",
+        "derives": [
+          "threshold",
+          "dwell"
+        ],
+        "from": "baseline signal history"
+      },
+      "prev_hash": "b1ce85d296d26b2daa2f72a82c86fc1ba9e008844acfc29a4e1e62efb41ff51d",
+      "sig": "737cbcacaa328d1c97f9c82a01da50d9b1ecd34bddcf6d81bb52ea7362aab5d9",
+      "hash": "716ca7bd9e2e088b3e783618665287cb922d608d0d296be45798b286d09d9310"
+    },
+    {
+      "seq": 10,
+      "ts": 1798266523.5863464,
+      "kind": "battle_close",
+      "correlation_id": "sf-smartfallback",
+      "policy_hash": "",
+      "region": "",
+      "data": {
+        "verdict": "hardened prototype: 17/17 tests, governor-validated",
+        "NOT": "private-stack sprint-battle certification (stack+model backend absent)"
+      },
+      "prev_hash": "716ca7bd9e2e088b3e783618665287cb922d608d0d296be45798b286d09d9310",
+      "sig": "b4d86a5cd9d56a4d339a0e01f725952f194671e019ce4b3400bd6e6b4ad9194e",
+      "hash": "a6f275e67590fed9c0fd6dbd05a0586c58a19d10897e9e2288daa3f457df2f33"
+    }
+  ],
+  "verify": true
+}

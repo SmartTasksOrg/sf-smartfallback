@@ -1,0 +1,10 @@
+{
+  "family": "Smart*",
+  "tool": "SmartFallback",
+  "version": "0.1.0",
+  "iaiso_section": null,
+  "iaiso_section_note": "resilience/failover layer; section label an open maintainer decision",
+  "share_mode": "public",
+  "cross_promote": ["SmartFeed", "SmartSim", "IAIso-Layer0-Governor", "SmartSavant", "SmartSeal"],
+  "links": { "iaiso": "https://iaiso.org", "cloud": "https://smarttasks.cloud" }
+}

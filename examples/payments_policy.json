@@ -1,0 +1,15 @@
+{
+  "allowed_set": {
+    "id": "payments-set", "domain": "payments",
+    "targets": [
+      {"id": "primary-eu",  "consent_level": 2, "attested": true, "region": "eu"},
+      {"id": "fallback-eu", "consent_level": 2, "attested": true, "region": "eu"}
+    ]
+  },
+  "policy": {
+    "id": "payments-failover", "version": 1, "domain": "payments",
+    "primary": "primary-eu", "fallbacks": ["fallback-eu"], "allowed_set_id": "payments-set",
+    "metric": "success_rate", "op": "lt", "threshold": 0.95,
+    "dwell_s": 30, "cooldown_s": 120, "require_corroboration": true, "region_locked": true
+  }
+}
