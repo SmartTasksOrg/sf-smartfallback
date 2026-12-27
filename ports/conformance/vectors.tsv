@@ -1,0 +1,14 @@
+#SECRET	5f6b6579
+#GENESIS_PREV	0000000000000000000000000000000000000000000000000000000000000000
+ELIGIBLE	True	True	2	us	True	2	us	True	=>	1	eligible
+ELIGIBLE	False	True	2	us	True	2	us	True	=>	0	unknown_target
+ELIGIBLE	True	True	2	us	False	2	us	True	=>	0	unknown_primary
+ELIGIBLE	True	False	2	us	True	2	us	True	=>	0	not_attested
+ELIGIBLE	True	True	1	us	True	2	us	True	=>	0	weaker_consent
+ELIGIBLE	True	True	2	eu	True	2	us	True	=>	0	region_violation
+ELIGIBLE	True	True	2	eu	True	2	us	False	=>	1	eligible
+ELIGIBLE	True	True	3	us	True	2	us	True	=>	1	eligible
+AUDIT	5f6b6579	{"correlation_id":"corr-1","data":{"metric":"success_rate","value":0.8},"kind":"signal","policy_hash":"abc123","prev_hash":"0000000000000000000000000000000000000000000000000000000000000000","region":"us","seq":0,"ts":1000.0}	=>	d8442cd343898e1b4e177ac7bca9b20619b98ff2397fb50234330e07f85f436e	93dc510fbcb837a9bd23cfc77e58536c1687038de4152355a033c95c9c0e78c6
+AUDIT	5f6b6579	{"correlation_id":"corr-1","data":{"action":"failover","to":"CAND"},"kind":"decision","policy_hash":"abc123","prev_hash":"93dc510fbcb837a9bd23cfc77e58536c1687038de4152355a033c95c9c0e78c6","region":"us","seq":1,"ts":1000.5}	=>	6e9c8cac8273ae634b649652c91f8e01d9c872314e11f8bdd035d9bc1d33697b	a24563954ac00167a5ca78449ff7ad26f77103249631d54f7aec5e69ef6ff421
+AUDIT	5f6b6579	{"correlation_id":"corr-1","data":{"granted":true,"target":"CAND"},"kind":"enforce","policy_hash":"abc123","prev_hash":"a24563954ac00167a5ca78449ff7ad26f77103249631d54f7aec5e69ef6ff421","region":"us","seq":2,"ts":1001.0}	=>	6134deb15a859bc1ee28bc5dc117528300afe7ef64e729e21300e7958b022dd6	fd8fa7f6e777dd76d774afb255503f567967c7053b114033d85db6030a807e1f
+AUDIT	5f6b6579	{"correlation_id":"corr-2","data":{"healthy_s":130.0,"to":"PRI"},"kind":"failback","policy_hash":"abc123","prev_hash":"fd8fa7f6e777dd76d774afb255503f567967c7053b114033d85db6030a807e1f","region":"us","seq":3,"ts":1300.0}	=>	0e44709bfbe02da5f19967072ff988b82732cbb7a03bbd97ebec055898d097bf	19f9ba406e13934deeb3f1439d708230378186a1aa3ad04032338115e114f268

@@ -1,0 +1,124 @@
+{
+  "secret_hex": "5f6b6579",
+  "genesis_prev": "0000000000000000000000000000000000000000000000000000000000000000",
+  "eligible": [
+    {
+      "cand_present": true,
+      "cand_attested": true,
+      "cand_consent": 2,
+      "cand_region": "us",
+      "prim_present": true,
+      "prim_consent": 2,
+      "prim_region": "us",
+      "region_locked": true,
+      "ok": true,
+      "reason": "eligible"
+    },
+    {
+      "cand_present": false,
+      "cand_attested": true,
+      "cand_consent": 2,
+      "cand_region": "us",
+      "prim_present": true,
+      "prim_consent": 2,
+      "prim_region": "us",
+      "region_locked": true,
+      "ok": false,
+      "reason": "unknown_target"
+    },
+    {
+      "cand_present": true,
+      "cand_attested": true,
+      "cand_consent": 2,
+      "cand_region": "us",
+      "prim_present": false,
+      "prim_consent": 2,
+      "prim_region": "us",
+      "region_locked": true,
+      "ok": false,
+      "reason": "unknown_primary"
+    },
+    {
+      "cand_present": true,
+      "cand_attested": false,
+      "cand_consent": 2,
+      "cand_region": "us",
+      "prim_present": true,
+      "prim_consent": 2,
+      "prim_region": "us",
+      "region_locked": true,
+      "ok": false,
+      "reason": "not_attested"
+    },
+    {
+      "cand_present": true,
+      "cand_attested": true,
+      "cand_consent": 1,
+      "cand_region": "us",
+      "prim_present": true,
+      "prim_consent": 2,
+      "prim_region": "us",
+      "region_locked": true,
+      "ok": false,
+      "reason": "weaker_consent"
+    },
+    {
+      "cand_present": true,
+      "cand_attested": true,
+      "cand_consent": 2,
+      "cand_region": "eu",
+      "prim_present": true,
+      "prim_consent": 2,
+      "prim_region": "us",
+      "region_locked": true,
+      "ok": false,
+      "reason": "region_violation"
+    },
+    {
+      "cand_present": true,
+      "cand_attested": true,
+      "cand_consent": 2,
+      "cand_region": "eu",
+      "prim_present": true,
+      "prim_consent": 2,
+      "prim_region": "us",
+      "region_locked": false,
+      "ok": true,
+      "reason": "eligible"
+    },
+    {
+      "cand_present": true,
+      "cand_attested": true,
+      "cand_consent": 3,
+      "cand_region": "us",
+      "prim_present": true,
+      "prim_consent": 2,
+      "prim_region": "us",
+      "region_locked": true,
+      "ok": true,
+      "reason": "eligible"
+    }
+  ],
+  "audit": [
+    {
+      "canon": "{\"correlation_id\":\"corr-1\",\"data\":{\"metric\":\"success_rate\",\"value\":0.8},\"kind\":\"signal\",\"policy_hash\":\"abc123\",\"prev_hash\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"region\":\"us\",\"seq\":0,\"ts\":1000.0}",
+      "sig": "d8442cd343898e1b4e177ac7bca9b20619b98ff2397fb50234330e07f85f436e",
+      "hash": "93dc510fbcb837a9bd23cfc77e58536c1687038de4152355a033c95c9c0e78c6"
+    },
+    {
+      "canon": "{\"correlation_id\":\"corr-1\",\"data\":{\"action\":\"failover\",\"to\":\"CAND\"},\"kind\":\"decision\",\"policy_hash\":\"abc123\",\"prev_hash\":\"93dc510fbcb837a9bd23cfc77e58536c1687038de4152355a033c95c9c0e78c6\",\"region\":\"us\",\"seq\":1,\"ts\":1000.5}",
+      "sig": "6e9c8cac8273ae634b649652c91f8e01d9c872314e11f8bdd035d9bc1d33697b",
+      "hash": "a24563954ac00167a5ca78449ff7ad26f77103249631d54f7aec5e69ef6ff421"
+    },
+    {
+      "canon": "{\"correlation_id\":\"corr-1\",\"data\":{\"granted\":true,\"target\":\"CAND\"},\"kind\":\"enforce\",\"policy_hash\":\"abc123\",\"prev_hash\":\"a24563954ac00167a5ca78449ff7ad26f77103249631d54f7aec5e69ef6ff421\",\"region\":\"us\",\"seq\":2,\"ts\":1001.0}",
+      "sig": "6134deb15a859bc1ee28bc5dc117528300afe7ef64e729e21300e7958b022dd6",
+      "hash": "fd8fa7f6e777dd76d774afb255503f567967c7053b114033d85db6030a807e1f"
+    },
+    {
+      "canon": "{\"correlation_id\":\"corr-2\",\"data\":{\"healthy_s\":130.0,\"to\":\"PRI\"},\"kind\":\"failback\",\"policy_hash\":\"abc123\",\"prev_hash\":\"fd8fa7f6e777dd76d774afb255503f567967c7053b114033d85db6030a807e1f\",\"region\":\"us\",\"seq\":3,\"ts\":1300.0}",
+      "sig": "0e44709bfbe02da5f19967072ff988b82732cbb7a03bbd97ebec055898d097bf",
+      "hash": "19f9ba406e13934deeb3f1439d708230378186a1aa3ad04032338115e114f268"
+    }
+  ]
+}

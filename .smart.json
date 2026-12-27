@@ -1,10 +1,14 @@
 {
   "family": "Smart*",
   "tool": "SmartFallback",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "iaiso_section": null,
   "iaiso_section_note": "resilience/failover layer; section label an open maintainer decision",
   "share_mode": "public",
+  "reference_language": "python",
+  "ports": ["node", "go", "java", "php", "ruby"],
+  "conformance": "ports/conformance/vectors.tsv",
+  "interop_surfaces": ["eligibility.eligible", "audit.hash_chain"],
   "cross_promote": ["SmartFeed", "SmartSim", "IAIso-Layer0-Governor", "SmartSavant", "SmartSeal"],
   "links": { "iaiso": "https://iaiso.org", "cloud": "https://smarttasks.cloud" }
 }
